@@ -1,0 +1,79 @@
+<!doctype html>
+
+
+.avatar{
+width:110px;height:110px;border-radius:16px;flex:0 0 110px;background:linear-gradient(135deg,var(--pink),var(--pink-2));
+display:grid;place-items:center;color:white;font-weight:700;font-size:36px;box-shadow:0 6px 18px rgba(243,169,199,0.28);
+}
+
+
+.meta{flex:1}
+h1{margin:0;font-size:20px;letter-spacing:0.2px}
+p.lead{margin:6px 0 12px;color:var(--muted)}
+
+
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.btn{padding:10px 14px;border-radius:10px;font-weight:600;border:0;cursor:pointer;background:var(--pink);color:#5a2332;text-decoration:none;box-shadow:0 6px 14px rgba(243,169,199,0.14)}
+.btn.secondary{background:transparent;border:1px solid rgba(90,35,50,0.08);color:var(--muted);font-weight:600}
+
+
+/* Small sections under the frame */
+.section{margin-top:18px;display:flex;gap:12px;align-items:center}
+.tag{background:#fff;border-radius:999px;padding:6px 10px;font-size:13px;color:#8b6b73;border:1px solid rgba(235,182,199,0.6)}
+
+
+/* Footer small */
+.foot{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
+
+
+@media (max-width:560px){
+.card{flex-direction:column;align-items:center;text-align:center}
+.meta{width:100%}
+.avatar{width:96px;height:96px}
+}
+</style>
+</head>
+<body>
+<main class="frame" role="main" aria-label="Profil singkat">
+<article class="card">
+<div class="avatar" aria-hidden="true">FA</div>
+<div class="meta">
+<h1>Fara Apriliana</h1>
+<p class="lead">Desainer & pembuat ilustrasi — membuat karya lembut berwarna pastel dan desain web sederhana.</p>
+<div class="links">
+<a class="btn" href="#portfolio">Portfolio</a>
+<a class="btn" href="#contact">Contact</a>
+<a class="btn secondary" href="#about">Tentang</a>
+</div>
+</div>
+</article>
+
+
+<div class="section" id="portfolio">
+<div class="tag">✨ Galeri</div>
+<div class="tag">🖼️ Ilustrasi</div>
+<div class="tag">💼 Klien</div>
+</div>
+
+
+<div class="section" id="about">
+<div style="flex:1">
+<strong>About</strong>
+<p class="lead" style="margin-top:8px;">Suka membuat visual bernuansa lembut, mockup cepat untuk webs, dan assets sosial media.</p>
+</div>
+<div style="min-width:140px;text-align:right">
+<small class="muted">Based in Indonesia</small>
+</div>
+</div>
+
+
+<div class="section" id="contact">
+<a class="btn" href="mailto:hello@example.com">Email</a>
+<a class="btn secondary" href="https://instagram.com/" target="_blank">Instagram</a>
+</div>
+
+
+<div class="foot">Made with ♥ — Soft pink frame template</div>
+</main>
+</body>
+</html>
